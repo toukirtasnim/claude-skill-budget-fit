@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""Console script for claude-skill-budget-fit.
+
+Prefer `python3 -m skill_budget_fit` in scripts and tests: it works even if
+this file loses its executable bit when pushed to git.
+"""
+
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from skill_budget_fit.cli import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())

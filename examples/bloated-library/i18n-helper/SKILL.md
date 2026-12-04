@@ -1,0 +1,6 @@
+---
+name: i18n-helper
+description: Find every hard-coded user-facing string in this change, move it into the translation files, check plural forms, and verify no string is built by concatenation. Search the diff for quoted strings shown to users, and move each one into the translation files. Check plural forms in every language the app supports: one and many are not enough for all of them. Flag strings built by concatenation: translators cannot translate halves of a sentence. Verify dates, numbers, and currencies are formatted for the user's locale, not the developer's. Check that translated strings fit the layout: German and French run longer than English. Confirm no translation key is missing in any language, and list the keys that are. Check that the fallback language is sensible when a translation is missing. Verify that right-to-left languages do not break the layout. Look for assumptions about name order, address formats, and date formats. Confirm that the translation files are reviewed by a native speaker before release. Check that the translators have context for each string, not just the string alone. Confirm that the translations are tested in the interface, not just in a spreadsheet.
+---
+
+Move hard-coded strings into translation files and check plural forms.

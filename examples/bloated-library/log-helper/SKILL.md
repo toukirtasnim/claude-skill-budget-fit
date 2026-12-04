@@ -1,0 +1,6 @@
+---
+name: log-helper
+description: Tidy the logging in this service so every line has the request id, the right level, and no sensitive data, then confirm the noisy debug lines are off in production. Give every log line the request id, so one request can be followed across services. Set the level by audience: errors for paging, warnings for things to fix, info for what happened. Remove sensitive data from logs: passwords, tokens, and personal data do not belong there at any level. Turn off the noisy debug lines in production, and keep them behind a flag for when they are needed. Make log messages say what happened and what to do next, not just that something failed. Check that the logs are actually read: an alert nobody sees is the same as no alert. Check that the log volume is reasonable: a thousand lines a minute means the level is wrong. Verify that the logs can answer the last incident's questions, or say what is missing. Look for the same error logged in five places: log it once, where it is handled. Confirm that the retention policy is written down, and that old logs are actually deleted. Check that the logs are searchable by the fields people actually search for. Confirm that the log format is consistent across services.
+---
+
+Tidy the logging so every line has the request id and the right level.

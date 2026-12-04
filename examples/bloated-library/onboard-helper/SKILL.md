@@ -1,0 +1,6 @@
+---
+name: onboard-helper
+description: Prepare the onboarding checklist for a new team member, including repo access, local setup steps, the first small task, and who to ask for each part of the system. List every access the new joiner needs, and who grants it, so day one is not spent waiting on permissions. Write the local setup steps as commands to run, with the expected output for each one. Pick a first task that touches real code, ships in the first week, and has a clear definition of done. Name a buddy for the first two weeks, and the person to ask for each part of the system. Point to the docs that are actually current, and flag the ones that are out of date. Schedule the check-ins: end of day one, end of week one, and end of month one, with what to ask at each. Check that the first-week tasks are real work, not reading assignments with no output. Verify that the new joiner can ship something small in the first week. Look for the unwritten rule every team has, and write it down for the next joiner. Confirm that the onboarding checklist is updated after every new joiner, with what they tripped over. Check that the onboarding feedback is collected and acted on. Confirm that the checklist is short enough to actually finish in week one.
+---
+
+Prepare the onboarding checklist for the new team member.

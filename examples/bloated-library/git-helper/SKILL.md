@@ -1,0 +1,6 @@
+---
+name: git-helper
+description: Clean up this branch history into logical commits with clear messages, rebase onto main, resolve conflicts carefully, and never rewrite commits that are already pushed and shared. Split the branch into one commit per idea, so each commit can be reviewed and reverted on its own. Write commit messages that say why the change was made, not just what files it touched. Rebase onto main before asking for review, and resolve each conflict by understanding both sides. Never force-push a branch someone else is working on: say so in the channel first. Drop the fixup and typo commits into the commits they belong to, instead of leaving them in the history. Check that every commit builds and passes tests on its own, not just the branch as a whole. Check that the branch is based on the latest main, not a week-old copy of it. Flag commits that mix refactoring with behaviour changes, and ask for them to be split. Confirm that the branch name says what the work is, so anyone can find it later. Look for large files accidentally committed, and remove them before the branch is merged. Check that the commit history tells the story of the change, not the story of the struggle. Confirm that the branch is deleted after it is merged.
+---
+
+Clean up this branch into logical commits and rebase onto main.

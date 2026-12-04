@@ -1,0 +1,6 @@
+---
+name: data-helper
+description: Validate the incoming dataset for missing values, wrong types, duplicate rows, and out-of-range numbers, then write a short report of what was fixed and what was dropped. Check the shape first: row count, column names, and types, before any value-level checks. Flag missing values per column, and say whether they were filled, dropped, or left as they are. Look for duplicates on the natural key, not just on the whole row. Check ranges against what the domain allows, and list the rows that fall outside with their values. Keep the raw file untouched: write the cleaned data to a new file and record every change made. Report the counts: rows in, rows out, rows fixed, rows dropped, and why each group was dropped. Check that the dataset's units are documented, and that nobody is mixing metres with feet. Look for the column that means two different things depending on the row, and split it. Confirm that the report shows the sample size next to every average. Flag any transformation that cannot be reversed or explained from the raw data. Check that the dataset has a documented owner, so questions have somewhere to go. Confirm that the cleaning steps are reproducible from the raw file.
+---
+
+Validate the incoming dataset and report what was fixed and dropped.

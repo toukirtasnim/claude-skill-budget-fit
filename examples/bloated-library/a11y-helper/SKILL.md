@@ -1,0 +1,6 @@
+---
+name: a11y-helper
+description: Audit this page for keyboard navigation, screen reader labels, colour contrast, and focus order, then list each issue with the WCAG criterion and the smallest fix. Tab through the page with the keyboard only: every action must be reachable, and the focus must always be visible. Check that every image has an alt text that says what the image is for, not what it looks like. Verify form fields have labels that a screen reader announces, not just greyed-out hint text that vanishes. Check contrast on text, icons, and borders, in light and dark mode if the page has both. Confirm the heading order makes sense without the styling: one main heading, then sections in order. Test the page zoomed to 200 percent: nothing important should disappear or overlap. Check that the page title describes the page, so a screen reader user knows where they are. Verify that dynamic content changes are announced, not silently swapped. Look for colour-only meaning: status must not be conveyed by colour alone. Confirm that the page works without a mouse, a touchscreen, or a screen. Check that the fixes are verified with a real screen reader, not just an automated checker. Confirm that the accessibility issues are tracked like bugs, with owners and dates.
+---
+
+Audit this page for accessibility and list each issue with its fix.

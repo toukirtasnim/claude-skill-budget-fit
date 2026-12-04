@@ -1,0 +1,6 @@
+---
+name: queue-helper
+description: Check the background jobs in this change for retries, dead-letter handling, idempotency, and timeouts, then list what happens when each job fails twice in a row. Confirm every job can run twice safely: a retry must never charge a customer twice or send an email twice. Check the retry policy: how many times, how far apart, and what happens when retries run out. Verify failed jobs land in a dead-letter queue with the error and the payload, not silently dropped. Look for jobs without timeouts: one stuck job must not block the whole queue. Check that long jobs report progress, so a stuck job and a slow job can be told apart. Confirm the queue is monitored: depth, age of the oldest job, and failures, with an alert on each. Check that the job payload is small: pass an id, not the whole object. Verify that the job ordering matters only where it must, and say where that is. Look for the job that should be a scheduled task, not a queued one. Confirm that the queue workers scale with the load, and that scaling is tested. Check that the jobs are named after what they do, so the queue is readable. Confirm that the job priorities reflect what users wait for.
+---
+
+Check the background jobs for retries, idempotency, and timeouts.
