@@ -13,8 +13,11 @@ No install. No API key. No network. Python 3.9+ and the standard library only.
 ```bash
 git clone https://github.com/toukirtasnim/claude-skill-budget-fit.git
 cd claude-skill-budget-fit
+chmod +x skill-budget-fit
 python3 --version  # needs 3.9 or newer
 ```
+
+If the executable bit is lost in your checkout, the module path `python3 -m skill_budget_fit ...` works the same — every command in this README uses it.
 
 Try the demo first — no real skills needed. It always works, even if you have no Claude skills installed yet:
 
