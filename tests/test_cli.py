@@ -177,11 +177,12 @@ class TestCli(unittest.TestCase):
 
     def test_console_script_runs(self):
         script = os.path.join(REPO, "skill-budget-fit")
-        self.assertTrue(os.access(script, os.X_OK))
+        # Run via python3, not direct execution: a fresh clone/upload may
+        # strip the executable bit, and the documented path needs no chmod.
         env = dict(os.environ)
         env["PYTHONPATH"] = REPO + os.pathsep + env.get("PYTHONPATH", "")
         result = subprocess.run(
-            [script, os.path.join(FIXTURES, "empty-library")],
+            [sys.executable, script, os.path.join(FIXTURES, "empty-library")],
             capture_output=True,
             text=True,
             cwd=REPO,

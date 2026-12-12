@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Claude Skill Budget Fit: Too many skills? Fit them all in the listing budget — with the fix generated.">
+  <rect width="1200" height="560" fill="#F7F5F0"/>
+  <text x="60" y="68" font-family="sans-serif" font-size="40" font-weight="bold" fill="#2E3A45">Claude Skill Budget Fit</text>
+  <text x="60" y="112" font-family="sans-serif" font-size="24" fill="#5C6B7A">Too many skills? Fit them all in the listing budget — with the fix generated.</text>
+  <g font-family="sans-serif" font-size="23">
+<rect x="60" y="170" width="1080" height="62" fill="#FFFFFF"/><rect x="60" y="170" width="14" height="62" fill="#C0392B"/><text x="95" y="210" fill="#2E3A45">30 demo skills checked</text><text x="1120" y="210" text-anchor="end" font-weight="bold" fill="#C0392B">24 AT-RISK · 4 OVER-CAP</text>
+<rect x="60" y="244" width="1080" height="62" fill="#FFFFFF"/><rect x="60" y="244" width="14" height="62" fill="#D9A441"/><text x="95" y="284" fill="#2E3A45">Listing before fix</text><text x="1120" y="284" text-anchor="end" font-weight="bold" fill="#D9A441">34,216 / 30,000 chars</text>
+<rect x="60" y="318" width="1080" height="62" fill="#FFFFFF"/><rect x="60" y="318" width="14" height="62" fill="#D9A441"/><text x="95" y="358" fill="#2E3A45">Per-entry cap</text><text x="1120" y="358" text-anchor="end" font-weight="bold" fill="#D9A441">1,536 chars — truncated past it</text>
+<rect x="60" y="392" width="1080" height="62" fill="#FFFFFF"/><rect x="60" y="392" width="14" height="62" fill="#2E7D5B"/><text x="95" y="432" fill="#2E3A45">Projected listing after overrides</text><text x="1120" y="432" text-anchor="end" font-weight="bold" fill="#2E7D5B">3,646 / 30,000 — FITS</text>
+  </g>
+  <text x="60" y="530" font-family="sans-serif" font-size="22" fill="#5C6B7A">Trim plan + skillOverrides plan · originals never touched · exit 0 / 1 / 2 · --json</text>
+</svg>

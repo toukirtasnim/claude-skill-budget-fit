@@ -4,3 +4,9 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+
+# Local QA / publishing notes (not part of the repo)
+QA/
+TOPICS.txt
+DESCRIPTION.txt
+PRODUCT_SPEC.md
